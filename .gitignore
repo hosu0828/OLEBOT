@@ -1,0 +1,12 @@
+# Build artifacts (colcon / CMake)
+build/
+install/
+log/
+*.so
+*.o
+CMakeCache.txt
+CMakeFiles/
+
+# Python
+__pycache__/
+*.py[cod]
