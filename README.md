@@ -105,8 +105,6 @@ The arms are not part of the MPC model. On hardware, the first arm joints are se
 | One-leg balance (Fig. 11) | One arm vs. both arms | 2.4 s → 3.0 s |
 | Driving (Fig. 13, Gazebo) | 2 m forward, two-wheel vs. single-leg skating | 3.651 s vs. 5.847 s |
 
-Demonstration GIF: TODO.
-
 ## Limitations
 
 - **Not real-time:** the do-mpc controller is rebuilt and set up inside every IMU callback. J1 reports an average command latency of 0.253 s on hardware. Faster control needs a simpler model or a QP formulation.
